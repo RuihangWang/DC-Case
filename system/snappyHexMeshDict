@@ -1,0 +1,771 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+|       o          |                                                          |
+|    o     o       | HELYX-OS                                                 |
+|   o   O   o      | Version: v2.4.0                                          |
+|    o     o       | Web:     http://www.engys.com                            |
+|       o          |                                                          |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location system;
+    object snappyHexMeshDict;
+}
+
+castellatedMesh on;
+snap off;
+addLayers off;
+geometry
+{
+    
+        box_pillar
+        {
+            type searchableBox;
+            min (11.0 3.4 0.0);
+            max (11.2 3.6 3.8);
+        }
+        
+        box_partition1
+        {
+            type searchableBox;
+            min (2.8 0.0 0.0);
+            max (2.8 6.8 3.0);
+        }
+        
+        box_partition2
+        {
+            type searchableBox;
+            min (18.4 0.0 0.0);
+            max (18.4 6.8 3.0);
+        }
+        
+        box_XDUA
+        {
+            type searchableBox;
+            min (4.4 1.6 0.0);
+            max (5.0 2.6 2.4);
+        }
+        
+        box_XDUB
+        {
+            type searchableBox;
+            min (16.6 4.2 0.0);
+            max (17.2 5.2 2.4);
+        }
+        
+        box_Partition_005
+        {
+            type searchableBox;
+            min (5.0 2.8 0.0);
+            max (5.8 2.8 2.4);
+        }
+        
+        box_Partition_006
+        {
+            type searchableBox;
+            min (15.8 2.8 0.0);
+            max (16.4 2.8 2.4);
+        }
+        
+        acu_wall_PCU_1
+        {
+            type searchableBox;
+            min (1.8 0.0 0.0);
+            max (2.8 3.2 2.0);
+        }
+        
+        acu_wall_PCU_2
+        {
+            type searchableBox;
+            min (1.8 3.4 0.0);
+            max (2.8 6.6 2.0);
+        }
+        
+        acu_wall_PCU_3
+        {
+            type searchableBox;
+            min (18.4 1.6 0.0);
+            max (20.0 6.6 2.0);
+        }
+        
+        rack_wall_SR1
+        {
+            type searchableBox;
+            min (4.95 4.0 0.0);
+            max (5.7 5.2 2.35);
+        }
+        
+        rack_wall_SR2
+        {
+            type searchableBox;
+            min (5.7 4.0 0.0);
+            max (6.45 5.2 2.35);
+        }
+        
+        rack_wall_SR3
+        {
+            type searchableBox;
+            min (6.45 4.0 0.0);
+            max (7.2 5.2 2.35);
+        }
+        
+        rack_wall_SR4
+        {
+            type searchableBox;
+            min (7.2 4.0 0.0);
+            max (7.95 5.2 2.35);
+        }
+        
+        rack_wall_SR5
+        {
+            type searchableBox;
+            min (7.95 4.0 0.0);
+            max (8.7 5.2 2.35);
+        }
+        
+        rack_wall_SR6
+        {
+            type searchableBox;
+            min (8.7 4.0 0.0);
+            max (9.45 5.2 2.35);
+        }
+        
+        rack_wall_SR7
+        {
+            type searchableBox;
+            min (9.45 4.0 0.0);
+            max (10.2 5.2 2.35);
+        }
+        
+        rack_wall_SR8
+        {
+            type searchableBox;
+            min (7.3 1.7 0.0);
+            max (8.05 2.9 2.35);
+        }
+        
+        rack_wall_SR9
+        {
+            type searchableBox;
+            min (8.05 1.7 0.0);
+            max (8.8 2.9 2.35);
+        }
+        
+        rack_wall_SR10
+        {
+            type searchableBox;
+            min (8.7 1.7 0.0);
+            max (9.45 2.9 2.35);
+        }
+        
+        rack_wall_SR11
+        {
+            type searchableBox;
+            min (9.45 1.7 0.0);
+            max (10.2 2.9 2.35);
+        }
+        
+        rack_wall_BMS
+        {
+            type searchableBox;
+            min (5.8 1.7 0.0);
+            max (6.55 2.9 2.35);
+        }
+        
+        rack_wall_NETWORK
+        {
+            type searchableBox;
+            min (6.55 1.7 0.0);
+            max (7.3 2.9 2.35);
+        }
+        
+        rack_wall_VR1
+        {
+            type searchableBox;
+            min (15.85 4.0 0.0);
+            max (16.65 5.2 2.35);
+        }
+        
+        rack_wall_VR2
+        {
+            type searchableBox;
+            min (15.05 4.0 0.0);
+            max (15.85 5.2 2.35);
+        }
+        
+        rack_wall_VR3
+        {
+            type searchableBox;
+            min (14.25 4.0 0.0);
+            max (15.05 5.2 2.35);
+        }
+        
+        rack_wall_VR4
+        {
+            type searchableBox;
+            min (13.45 4.0 0.0);
+            max (14.25 5.2 2.35);
+        }
+        
+        rack_wall_VR5
+        {
+            type searchableBox;
+            min (12.65 4.0 0.0);
+            max (13.45 5.2 2.35);
+        }
+        
+        rack_wall_VR6
+        {
+            type searchableBox;
+            min (11.85 4.0 0.0);
+            max (12.65 5.2 2.35);
+        }
+        
+        rack_wall_VR7
+        {
+            type searchableBox;
+            min (15.05 1.7 0.0);
+            max (15.85 2.9 2.35);
+        }
+        
+        rack_wall_VR8
+        {
+            type searchableBox;
+            min (14.25 1.7 0.0);
+            max (15.05 2.9 2.35);
+        }
+        
+        rack_wall_VR9
+        {
+            type searchableBox;
+            min (13.45 1.7 0.0);
+            max (14.25 2.9 2.35);
+        }
+        
+        rack_wall_VR10
+        {
+            type searchableBox;
+            min (12.65 1.7 0.0);
+            max (13.45 2.9 2.35);
+        }
+        
+        rack_wall_VR11
+        {
+            type searchableBox;
+            min (11.85 1.7 0.0);
+            max (12.65 2.9 2.35);
+        }
+        
+}
+
+castellatedMeshControls
+{
+    features
+    (
+    );
+    refinementSurfaces
+    {
+        
+        box_pillar
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        box_partition1
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        box_partition2
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        box_XDUA
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        box_XDUB
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        box_Partition_005
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        box_Partition_006
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        acu_wall_PCU_1
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        acu_wall_PCU_2
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        acu_wall_PCU_3
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_SR1
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_SR2
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_SR3
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_SR4
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_SR5
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_SR6
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_SR7
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_SR8
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_SR9
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_SR10
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_SR11
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_BMS
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_NETWORK
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_VR1
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_VR2
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_VR3
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_VR4
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_VR5
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_VR6
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_VR7
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_VR8
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_VR9
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_VR10
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+        rack_wall_VR11
+        {
+            level (0 0);
+            patchInfo {
+                type wall;
+            }
+        }
+        
+    }
+    refinementRegions
+    {
+        
+            rack_wall_SR1
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_SR2
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_SR3
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_SR4
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_SR5
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_SR6
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_SR7
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_SR8
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_SR9
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_SR10
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_SR11
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_BMS
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_NETWORK
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_VR1
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_VR2
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_VR3
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_VR4
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_VR5
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_VR6
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_VR7
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_VR8
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_VR9
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_VR10
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+            rack_wall_VR11
+            {
+                mode inside;
+                levels ((0 2));
+            }
+            
+    }
+
+    locationInMesh ( 0.0 0.0 0.0 );
+    maxLocalCells 8000000;
+    maxGlobalCells 24000000;
+    minRefinementCells 0;
+    nCellsBetweenLevels 1;
+    resolveFeatureAngle 30.0;
+    allowFreeStandingZoneFaces true;
+    planarAngle 30.0;
+    maxLoadUnbalance 0.1;
+}
+
+snapControls
+{
+    nSolveIter 30;
+    nSmoothPatch 3;
+    tolerance 2.0;
+    nRelaxIter 5;
+    nFeatureSnapIter 10;
+    implicitFeatureSnap false;
+    explicitFeatureSnap true;
+    multiRegionFeatureSnap false;
+}
+
+addLayersControls
+{
+    layers
+    {
+    }
+
+    relativeSizes true;
+    expansionRatio 1.0;
+    finalLayerThickness 0.3;
+    minThickness 0.25;
+    nGrow 0;
+    featureAngle 130.0;
+    slipFeatureAngle 30.0;
+    nRelaxIter 5;
+    nSmoothSurfaceNormals 1;
+    nSmoothNormals 3;
+    nSmoothThickness 10;
+    maxFaceThicknessRatio 0.5;
+    maxThicknessToMedialRatio 0.3;
+    minMedialAxisAngle 90;
+    nBufferCellsNoExtrude 0;
+    nLayerIter 50;
+    nRelaxedIter 20;
+    writeVTK false;
+    noErrors false;
+    layerRecovery 1;
+    growZoneLayers false;
+    projectGrownUp 0.0;
+}
+
+meshQualityControls
+{
+    maxNonOrtho 60.0;
+    maxBoundarySkewness 20;
+    maxInternalSkewness 4;
+    maxConcave 80.0;
+    minFlatness 0.5;
+    minVol 1.0E-13;
+    minTetQuality 1.0E-15;
+    minArea -1.0;
+    minTwist 0.02;
+    minDeterminant 0.001;
+    minFaceWeight 0.05;
+    minVolRatio 0.01;
+    minTriangleTwist -1.0;
+    nSmoothScale 4;
+    errorReduction 0.75;
+    relaxed
+    {
+        maxNonOrtho 60;
+    }
+}
+
+debug 0;
+mergeTolerance 1.0E-6;
+autoBlockMesh true;

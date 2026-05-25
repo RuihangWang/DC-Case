@@ -1,0 +1,4789 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2306                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       polyBoundaryMesh;
+    location    "constant/polyMesh";
+    object      boundary;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+746
+(
+    room_wall_ffminx
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          612;
+        startFace       563283;
+    }
+    room_wall_ffmaxx
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          612;
+        startFace       563895;
+    }
+    room_wall_ffminy
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1894;
+        startFace       564507;
+    }
+    room_wall_ffmaxy
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1944;
+        startFace       566401;
+    }
+    room_wall_ffminz
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          5075;
+        startFace       568345;
+    }
+    room_wall_ffmaxz
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          3671;
+        startFace       573420;
+    }
+    box_pillar
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          72;
+        startFace       577091;
+    }
+    box_partition1
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          371;
+        startFace       577163;
+    }
+    box_partition2
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          520;
+        startFace       577534;
+    }
+    box_XDUA
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          207;
+        startFace       578054;
+    }
+    box_XDUB
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          595;
+        startFace       578261;
+    }
+    box_Partition_005
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          312;
+        startFace       578856;
+    }
+    box_Partition_006
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          410;
+        startFace       579168;
+    }
+    acu_wall_PCU_1
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          288;
+        startFace       579578;
+    }
+    acu_wall_PCU_2
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          324;
+        startFace       579866;
+    }
+    acu_wall_PCU_3
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          734;
+        startFace       580190;
+    }
+    rack_wall_SR1
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          2178;
+        startFace       580924;
+    }
+    rack_wall_SR2
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1060;
+        startFace       583102;
+    }
+    rack_wall_SR3
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1070;
+        startFace       584162;
+    }
+    rack_wall_SR4
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1060;
+        startFace       585232;
+    }
+    rack_wall_SR5
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1060;
+        startFace       586292;
+    }
+    rack_wall_SR6
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1070;
+        startFace       587352;
+    }
+    rack_wall_SR7
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          2188;
+        startFace       588422;
+    }
+    rack_wall_SR8
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1080;
+        startFace       590610;
+    }
+    rack_wall_SR9
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1082;
+        startFace       591690;
+    }
+    rack_wall_SR10
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          968;
+        startFace       592772;
+    }
+    rack_wall_SR11
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          2188;
+        startFace       593740;
+    }
+    rack_wall_BMS
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          2428;
+        startFace       595928;
+    }
+    rack_wall_NETWORK
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1300;
+        startFace       598356;
+    }
+    rack_wall_VR1
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1326;
+        startFace       599656;
+    }
+    rack_wall_VR2
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1148;
+        startFace       600982;
+    }
+    rack_wall_VR3
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1108;
+        startFace       602130;
+    }
+    rack_wall_VR4
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1098;
+        startFace       603238;
+    }
+    rack_wall_VR5
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1118;
+        startFace       604336;
+    }
+    rack_wall_VR6
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          2246;
+        startFace       605454;
+    }
+    rack_wall_VR7
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          2236;
+        startFace       607700;
+    }
+    rack_wall_VR8
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1108;
+        startFace       609936;
+    }
+    rack_wall_VR9
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1108;
+        startFace       611044;
+    }
+    rack_wall_VR10
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1108;
+        startFace       612152;
+    }
+    rack_wall_VR11
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          2236;
+        startFace       613260;
+    }
+    acu_supply_PCU_1
+    {
+        type            patch;
+        nFaces          81;
+        startFace       615496;
+    }
+    acu_return_PCU_1
+    {
+        type            patch;
+        nFaces          45;
+        startFace       615577;
+    }
+    acu_supply_PCU_2
+    {
+        type            patch;
+        nFaces          81;
+        startFace       615622;
+    }
+    acu_return_PCU_2
+    {
+        type            patch;
+        nFaces          45;
+        startFace       615703;
+    }
+    acu_supply_PCU_3
+    {
+        type            patch;
+        nFaces          81;
+        startFace       615748;
+    }
+    acu_return_PCU_3
+    {
+        type            patch;
+        nFaces          45;
+        startFace       615829;
+    }
+    rack_air_leak_SR1_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       615874;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR1_slave;
+    }
+    rack_air_leak_SR1_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       616109;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR1_master;
+    }
+    server_inlet_SR1_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616344;
+    }
+    server_outlet_SR1_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616354;
+    }
+    server_inlet_SR1_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616364;
+    }
+    server_outlet_SR1_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616374;
+    }
+    server_inlet_SR1_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616384;
+    }
+    server_outlet_SR1_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616394;
+    }
+    server_inlet_SR1_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616404;
+    }
+    server_outlet_SR1_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616414;
+    }
+    server_inlet_SR1_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616424;
+    }
+    server_outlet_SR1_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616434;
+    }
+    server_inlet_SR1_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616444;
+    }
+    server_outlet_SR1_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616454;
+    }
+    server_inlet_SR1_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616464;
+    }
+    server_outlet_SR1_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616474;
+    }
+    server_inlet_SR1_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616484;
+    }
+    server_outlet_SR1_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616494;
+    }
+    server_inlet_SR1_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616504;
+    }
+    server_outlet_SR1_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616514;
+    }
+    server_inlet_SR1_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616524;
+    }
+    server_outlet_SR1_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616534;
+    }
+    server_inlet_SR1_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616544;
+    }
+    server_outlet_SR1_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616554;
+    }
+    server_inlet_SR1_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616564;
+    }
+    server_outlet_SR1_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       616574;
+    }
+    server_inlet_SR1_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       616584;
+    }
+    server_outlet_SR1_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       616589;
+    }
+    rack_air_leak_SR2_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       616594;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR2_slave;
+    }
+    rack_air_leak_SR2_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       616829;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR2_master;
+    }
+    server_inlet_SR2_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617064;
+    }
+    server_outlet_SR2_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617074;
+    }
+    server_inlet_SR2_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617084;
+    }
+    server_outlet_SR2_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617094;
+    }
+    server_inlet_SR2_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617104;
+    }
+    server_outlet_SR2_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617114;
+    }
+    server_inlet_SR2_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617124;
+    }
+    server_outlet_SR2_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617134;
+    }
+    server_inlet_SR2_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617144;
+    }
+    server_outlet_SR2_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617154;
+    }
+    server_inlet_SR2_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617164;
+    }
+    server_outlet_SR2_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617174;
+    }
+    server_inlet_SR2_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617184;
+    }
+    server_outlet_SR2_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617194;
+    }
+    server_inlet_SR2_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617204;
+    }
+    server_outlet_SR2_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617214;
+    }
+    server_inlet_SR2_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617224;
+    }
+    server_outlet_SR2_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617234;
+    }
+    server_inlet_SR2_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617244;
+    }
+    server_outlet_SR2_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617254;
+    }
+    server_inlet_SR2_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617264;
+    }
+    server_outlet_SR2_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617274;
+    }
+    server_inlet_SR2_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       617284;
+    }
+    server_outlet_SR2_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       617289;
+    }
+    server_inlet_SR2_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       617294;
+    }
+    server_outlet_SR2_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       617299;
+    }
+    rack_air_leak_SR3_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       617304;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR3_slave;
+    }
+    rack_air_leak_SR3_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       617539;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR3_master;
+    }
+    server_inlet_SR3_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617774;
+    }
+    server_outlet_SR3_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617784;
+    }
+    server_inlet_SR3_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617794;
+    }
+    server_outlet_SR3_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617804;
+    }
+    server_inlet_SR3_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617814;
+    }
+    server_outlet_SR3_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617824;
+    }
+    server_inlet_SR3_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617834;
+    }
+    server_outlet_SR3_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617844;
+    }
+    server_inlet_SR3_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617854;
+    }
+    server_outlet_SR3_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617864;
+    }
+    server_inlet_SR3_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617874;
+    }
+    server_outlet_SR3_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617884;
+    }
+    server_inlet_SR3_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617894;
+    }
+    server_outlet_SR3_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617904;
+    }
+    server_inlet_SR3_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617914;
+    }
+    server_outlet_SR3_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617924;
+    }
+    server_inlet_SR3_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617934;
+    }
+    server_outlet_SR3_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617944;
+    }
+    server_inlet_SR3_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617954;
+    }
+    server_outlet_SR3_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617964;
+    }
+    server_inlet_SR3_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617974;
+    }
+    server_outlet_SR3_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       617984;
+    }
+    server_inlet_SR3_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       617994;
+    }
+    server_outlet_SR3_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       617999;
+    }
+    rack_air_leak_SR4_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       618004;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR4_slave;
+    }
+    rack_air_leak_SR4_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       618239;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR4_master;
+    }
+    server_inlet_SR4_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618474;
+    }
+    server_outlet_SR4_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618484;
+    }
+    server_inlet_SR4_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618494;
+    }
+    server_outlet_SR4_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618504;
+    }
+    server_inlet_SR4_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618514;
+    }
+    server_outlet_SR4_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618524;
+    }
+    server_inlet_SR4_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618534;
+    }
+    server_outlet_SR4_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618544;
+    }
+    server_inlet_SR4_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618554;
+    }
+    server_outlet_SR4_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618564;
+    }
+    server_inlet_SR4_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618574;
+    }
+    server_outlet_SR4_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618584;
+    }
+    server_inlet_SR4_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618594;
+    }
+    server_outlet_SR4_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618604;
+    }
+    server_inlet_SR4_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618614;
+    }
+    server_outlet_SR4_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618624;
+    }
+    server_inlet_SR4_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618634;
+    }
+    server_outlet_SR4_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618644;
+    }
+    server_inlet_SR4_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618654;
+    }
+    server_outlet_SR4_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618664;
+    }
+    server_inlet_SR4_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618674;
+    }
+    server_outlet_SR4_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       618684;
+    }
+    server_inlet_SR4_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       618694;
+    }
+    server_outlet_SR4_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       618699;
+    }
+    server_inlet_SR4_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       618704;
+    }
+    server_outlet_SR4_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       618709;
+    }
+    rack_air_leak_SR5_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       618714;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR5_slave;
+    }
+    rack_air_leak_SR5_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       618949;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR5_master;
+    }
+    server_inlet_SR5_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619184;
+    }
+    server_outlet_SR5_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619194;
+    }
+    server_inlet_SR5_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619204;
+    }
+    server_outlet_SR5_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619214;
+    }
+    server_inlet_SR5_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619224;
+    }
+    server_outlet_SR5_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619234;
+    }
+    server_inlet_SR5_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619244;
+    }
+    server_outlet_SR5_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619254;
+    }
+    server_inlet_SR5_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619264;
+    }
+    server_outlet_SR5_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619274;
+    }
+    server_inlet_SR5_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619284;
+    }
+    server_outlet_SR5_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619294;
+    }
+    server_inlet_SR5_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619304;
+    }
+    server_outlet_SR5_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619314;
+    }
+    server_inlet_SR5_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619324;
+    }
+    server_outlet_SR5_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619334;
+    }
+    server_inlet_SR5_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619344;
+    }
+    server_outlet_SR5_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619354;
+    }
+    server_inlet_SR5_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619364;
+    }
+    server_outlet_SR5_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619374;
+    }
+    server_inlet_SR5_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619384;
+    }
+    server_outlet_SR5_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619394;
+    }
+    server_inlet_SR5_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       619404;
+    }
+    server_outlet_SR5_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       619409;
+    }
+    server_inlet_SR5_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       619414;
+    }
+    server_outlet_SR5_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       619419;
+    }
+    rack_air_leak_SR6_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       619424;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR6_slave;
+    }
+    rack_air_leak_SR6_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       619659;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR6_master;
+    }
+    server_inlet_SR6_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619894;
+    }
+    server_outlet_SR6_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619904;
+    }
+    server_inlet_SR6_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619914;
+    }
+    server_outlet_SR6_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619924;
+    }
+    server_inlet_SR6_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619934;
+    }
+    server_outlet_SR6_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619944;
+    }
+    server_inlet_SR6_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619954;
+    }
+    server_outlet_SR6_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619964;
+    }
+    server_inlet_SR6_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619974;
+    }
+    server_outlet_SR6_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619984;
+    }
+    server_inlet_SR6_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       619994;
+    }
+    server_outlet_SR6_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620004;
+    }
+    server_inlet_SR6_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620014;
+    }
+    server_outlet_SR6_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620024;
+    }
+    server_inlet_SR6_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620034;
+    }
+    server_outlet_SR6_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620044;
+    }
+    server_inlet_SR6_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620054;
+    }
+    server_outlet_SR6_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620064;
+    }
+    server_inlet_SR6_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620074;
+    }
+    server_outlet_SR6_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620084;
+    }
+    server_inlet_SR6_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620094;
+    }
+    server_outlet_SR6_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620104;
+    }
+    server_inlet_SR6_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       620114;
+    }
+    server_outlet_SR6_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       620119;
+    }
+    rack_air_leak_SR7_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       620124;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR7_slave;
+    }
+    rack_air_leak_SR7_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       620359;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR7_master;
+    }
+    server_inlet_SR7_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620594;
+    }
+    server_outlet_SR7_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620604;
+    }
+    server_inlet_SR7_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620614;
+    }
+    server_outlet_SR7_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620624;
+    }
+    server_inlet_SR7_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620634;
+    }
+    server_outlet_SR7_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620644;
+    }
+    server_inlet_SR7_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620654;
+    }
+    server_outlet_SR7_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620664;
+    }
+    server_inlet_SR7_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620674;
+    }
+    server_outlet_SR7_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620684;
+    }
+    server_inlet_SR7_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620694;
+    }
+    server_outlet_SR7_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620704;
+    }
+    server_inlet_SR7_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620714;
+    }
+    server_outlet_SR7_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620724;
+    }
+    server_inlet_SR7_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620734;
+    }
+    server_outlet_SR7_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620744;
+    }
+    server_inlet_SR7_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620754;
+    }
+    server_outlet_SR7_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620764;
+    }
+    server_inlet_SR7_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620774;
+    }
+    server_outlet_SR7_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620784;
+    }
+    server_inlet_SR7_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620794;
+    }
+    server_outlet_SR7_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       620804;
+    }
+    server_inlet_SR7_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       620814;
+    }
+    server_outlet_SR7_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       620819;
+    }
+    server_inlet_SR7_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       620824;
+    }
+    server_outlet_SR7_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       620829;
+    }
+    rack_air_leak_SR8_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       620834;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR8_slave;
+    }
+    rack_air_leak_SR8_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       621069;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR8_master;
+    }
+    server_inlet_SR8_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621304;
+    }
+    server_outlet_SR8_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621314;
+    }
+    server_inlet_SR8_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621324;
+    }
+    server_outlet_SR8_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621334;
+    }
+    server_inlet_SR8_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621344;
+    }
+    server_outlet_SR8_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621354;
+    }
+    server_inlet_SR8_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621364;
+    }
+    server_outlet_SR8_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621374;
+    }
+    server_inlet_SR8_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621384;
+    }
+    server_outlet_SR8_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621394;
+    }
+    server_inlet_SR8_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621404;
+    }
+    server_outlet_SR8_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621414;
+    }
+    server_inlet_SR8_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621424;
+    }
+    server_outlet_SR8_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621434;
+    }
+    server_inlet_SR8_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621444;
+    }
+    server_outlet_SR8_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621454;
+    }
+    server_inlet_SR8_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621464;
+    }
+    server_outlet_SR8_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621474;
+    }
+    server_inlet_SR8_33
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621484;
+    }
+    server_outlet_SR8_33
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621494;
+    }
+    server_inlet_SR8_35
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621504;
+    }
+    server_outlet_SR8_35
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621514;
+    }
+    rack_air_leak_SR9_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          187;
+        startFace       621524;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR9_slave;
+    }
+    rack_air_leak_SR9_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          187;
+        startFace       621711;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR9_master;
+    }
+    server_inlet_SR9_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621898;
+    }
+    server_outlet_SR9_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621908;
+    }
+    server_inlet_SR9_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621918;
+    }
+    server_outlet_SR9_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621928;
+    }
+    server_inlet_SR9_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621938;
+    }
+    server_outlet_SR9_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621948;
+    }
+    server_inlet_SR9_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621958;
+    }
+    server_outlet_SR9_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621968;
+    }
+    server_inlet_SR9_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621978;
+    }
+    server_outlet_SR9_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621988;
+    }
+    server_inlet_SR9_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       621998;
+    }
+    server_outlet_SR9_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622008;
+    }
+    server_inlet_SR9_36
+    {
+        type            patch;
+        nFaces          5;
+        startFace       622018;
+    }
+    server_outlet_SR9_36
+    {
+        type            patch;
+        nFaces          5;
+        startFace       622023;
+    }
+    server_inlet_SR9_37
+    {
+        type            patch;
+        nFaces          5;
+        startFace       622028;
+    }
+    server_outlet_SR9_37
+    {
+        type            patch;
+        nFaces          5;
+        startFace       622033;
+    }
+    server_inlet_SR9_38
+    {
+        type            patch;
+        nFaces          5;
+        startFace       622038;
+    }
+    server_outlet_SR9_38
+    {
+        type            patch;
+        nFaces          5;
+        startFace       622043;
+    }
+    server_inlet_SR9_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       622048;
+    }
+    server_outlet_SR9_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       622053;
+    }
+    server_inlet_SR9_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       622058;
+    }
+    server_outlet_SR9_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       622063;
+    }
+    rack_air_leak_SR10_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       622068;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR10_slave;
+    }
+    rack_air_leak_SR10_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       622303;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR10_master;
+    }
+    server_inlet_SR10_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622538;
+    }
+    server_outlet_SR10_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622548;
+    }
+    server_inlet_SR10_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622558;
+    }
+    server_outlet_SR10_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622568;
+    }
+    server_inlet_SR10_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622578;
+    }
+    server_outlet_SR10_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622588;
+    }
+    server_inlet_SR10_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622598;
+    }
+    server_outlet_SR10_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622608;
+    }
+    server_inlet_SR10_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622618;
+    }
+    server_outlet_SR10_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622628;
+    }
+    server_inlet_SR10_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622638;
+    }
+    server_outlet_SR10_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622648;
+    }
+    server_inlet_SR10_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622658;
+    }
+    server_outlet_SR10_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622668;
+    }
+    server_inlet_SR10_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622678;
+    }
+    server_outlet_SR10_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622688;
+    }
+    server_inlet_SR10_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622698;
+    }
+    server_outlet_SR10_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622708;
+    }
+    server_inlet_SR10_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622718;
+    }
+    server_outlet_SR10_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622728;
+    }
+    server_inlet_SR10_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622738;
+    }
+    server_outlet_SR10_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622748;
+    }
+    server_inlet_SR10_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622758;
+    }
+    server_outlet_SR10_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       622768;
+    }
+    rack_air_leak_SR11_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       622778;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR11_slave;
+    }
+    rack_air_leak_SR11_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       623013;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_SR11_master;
+    }
+    server_inlet_SR11_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623248;
+    }
+    server_outlet_SR11_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623258;
+    }
+    server_inlet_SR11_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623268;
+    }
+    server_outlet_SR11_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623278;
+    }
+    server_inlet_SR11_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623288;
+    }
+    server_outlet_SR11_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623298;
+    }
+    server_inlet_SR11_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623308;
+    }
+    server_outlet_SR11_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623318;
+    }
+    server_inlet_SR11_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623328;
+    }
+    server_outlet_SR11_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623338;
+    }
+    server_inlet_SR11_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623348;
+    }
+    server_outlet_SR11_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623358;
+    }
+    server_inlet_SR11_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623368;
+    }
+    server_outlet_SR11_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623378;
+    }
+    server_inlet_SR11_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623388;
+    }
+    server_outlet_SR11_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623398;
+    }
+    server_inlet_SR11_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623408;
+    }
+    server_outlet_SR11_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623418;
+    }
+    server_inlet_SR11_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623428;
+    }
+    server_outlet_SR11_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623438;
+    }
+    server_inlet_SR11_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623448;
+    }
+    server_outlet_SR11_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       623458;
+    }
+    server_inlet_SR11_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       623468;
+    }
+    server_outlet_SR11_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       623473;
+    }
+    server_inlet_SR11_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       623478;
+    }
+    server_outlet_SR11_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       623483;
+    }
+    rack_air_leak_BMS_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       623488;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_BMS_slave;
+    }
+    rack_air_leak_BMS_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       623723;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_BMS_master;
+    }
+    rack_air_leak_NETWORK_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       623958;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_NETWORK_slave;
+    }
+    rack_air_leak_NETWORK_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       624193;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_NETWORK_master;
+    }
+    rack_air_leak_VR1_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       624428;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR1_slave;
+    }
+    rack_air_leak_VR1_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       624663;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR1_master;
+    }
+    server_inlet_VR1_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       624898;
+    }
+    server_outlet_VR1_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       624908;
+    }
+    server_inlet_VR1_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       624918;
+    }
+    server_outlet_VR1_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       624928;
+    }
+    server_inlet_VR1_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       624938;
+    }
+    server_outlet_VR1_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       624948;
+    }
+    server_inlet_VR1_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       624958;
+    }
+    server_outlet_VR1_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       624968;
+    }
+    server_inlet_VR1_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       624978;
+    }
+    server_outlet_VR1_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       624988;
+    }
+    server_inlet_VR1_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       624998;
+    }
+    server_outlet_VR1_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625008;
+    }
+    server_inlet_VR1_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625018;
+    }
+    server_outlet_VR1_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625028;
+    }
+    server_inlet_VR1_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625038;
+    }
+    server_outlet_VR1_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625048;
+    }
+    server_inlet_VR1_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625058;
+    }
+    server_outlet_VR1_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625068;
+    }
+    server_inlet_VR1_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625078;
+    }
+    server_outlet_VR1_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625088;
+    }
+    server_inlet_VR1_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625098;
+    }
+    server_outlet_VR1_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625108;
+    }
+    server_inlet_VR1_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625118;
+    }
+    server_outlet_VR1_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625128;
+    }
+    server_inlet_VR1_33
+    {
+        type            patch;
+        nFaces          5;
+        startFace       625138;
+    }
+    server_outlet_VR1_33
+    {
+        type            patch;
+        nFaces          5;
+        startFace       625143;
+    }
+    server_inlet_VR1_34
+    {
+        type            patch;
+        nFaces          5;
+        startFace       625148;
+    }
+    server_outlet_VR1_34
+    {
+        type            patch;
+        nFaces          5;
+        startFace       625153;
+    }
+    rack_air_leak_VR2_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       625158;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR2_slave;
+    }
+    rack_air_leak_VR2_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       625393;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR2_master;
+    }
+    server_inlet_VR2_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625628;
+    }
+    server_outlet_VR2_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625638;
+    }
+    server_inlet_VR2_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625648;
+    }
+    server_outlet_VR2_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625658;
+    }
+    server_inlet_VR2_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625668;
+    }
+    server_outlet_VR2_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625678;
+    }
+    server_inlet_VR2_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625688;
+    }
+    server_outlet_VR2_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625698;
+    }
+    server_inlet_VR2_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625708;
+    }
+    server_outlet_VR2_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625718;
+    }
+    server_inlet_VR2_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625728;
+    }
+    server_outlet_VR2_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625738;
+    }
+    server_inlet_VR2_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625748;
+    }
+    server_outlet_VR2_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625758;
+    }
+    server_inlet_VR2_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625768;
+    }
+    server_outlet_VR2_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625778;
+    }
+    server_inlet_VR2_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625788;
+    }
+    server_outlet_VR2_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625798;
+    }
+    server_inlet_VR2_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625808;
+    }
+    server_outlet_VR2_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625818;
+    }
+    server_inlet_VR2_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625828;
+    }
+    server_outlet_VR2_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625838;
+    }
+    server_inlet_VR2_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625848;
+    }
+    server_outlet_VR2_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625858;
+    }
+    server_inlet_VR2_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625868;
+    }
+    server_outlet_VR2_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       625878;
+    }
+    server_inlet_VR2_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       625888;
+    }
+    server_outlet_VR2_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       625893;
+    }
+    rack_air_leak_VR3_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       625898;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR3_slave;
+    }
+    rack_air_leak_VR3_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       626133;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR3_master;
+    }
+    server_inlet_VR3_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626368;
+    }
+    server_outlet_VR3_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626378;
+    }
+    server_inlet_VR3_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626388;
+    }
+    server_outlet_VR3_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626398;
+    }
+    server_inlet_VR3_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626408;
+    }
+    server_outlet_VR3_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626418;
+    }
+    server_inlet_VR3_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626428;
+    }
+    server_outlet_VR3_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626438;
+    }
+    server_inlet_VR3_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626448;
+    }
+    server_outlet_VR3_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626458;
+    }
+    server_inlet_VR3_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626468;
+    }
+    server_outlet_VR3_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626478;
+    }
+    server_inlet_VR3_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626488;
+    }
+    server_outlet_VR3_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626498;
+    }
+    server_inlet_VR3_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626508;
+    }
+    server_outlet_VR3_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626518;
+    }
+    server_inlet_VR3_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626528;
+    }
+    server_outlet_VR3_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626538;
+    }
+    server_inlet_VR3_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626548;
+    }
+    server_outlet_VR3_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626558;
+    }
+    server_inlet_VR3_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626568;
+    }
+    server_outlet_VR3_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626578;
+    }
+    server_inlet_VR3_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626588;
+    }
+    server_outlet_VR3_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626598;
+    }
+    server_inlet_VR3_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626608;
+    }
+    server_outlet_VR3_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626618;
+    }
+    server_inlet_VR3_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626628;
+    }
+    server_outlet_VR3_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626638;
+    }
+    server_inlet_VR3_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626648;
+    }
+    server_outlet_VR3_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       626658;
+    }
+    server_inlet_VR3_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       626668;
+    }
+    server_outlet_VR3_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       626673;
+    }
+    rack_air_leak_VR4_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       626678;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR4_slave;
+    }
+    rack_air_leak_VR4_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       626913;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR4_master;
+    }
+    server_inlet_VR4_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627148;
+    }
+    server_outlet_VR4_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627158;
+    }
+    server_inlet_VR4_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627168;
+    }
+    server_outlet_VR4_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627178;
+    }
+    server_inlet_VR4_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627188;
+    }
+    server_outlet_VR4_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627198;
+    }
+    server_inlet_VR4_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627208;
+    }
+    server_outlet_VR4_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627218;
+    }
+    server_inlet_VR4_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627228;
+    }
+    server_outlet_VR4_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627238;
+    }
+    server_inlet_VR4_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627248;
+    }
+    server_outlet_VR4_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627258;
+    }
+    server_inlet_VR4_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627268;
+    }
+    server_outlet_VR4_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627278;
+    }
+    server_inlet_VR4_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627288;
+    }
+    server_outlet_VR4_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627298;
+    }
+    server_inlet_VR4_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627308;
+    }
+    server_outlet_VR4_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627318;
+    }
+    server_inlet_VR4_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627328;
+    }
+    server_outlet_VR4_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627338;
+    }
+    server_inlet_VR4_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627348;
+    }
+    server_outlet_VR4_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627358;
+    }
+    server_inlet_VR4_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627368;
+    }
+    server_outlet_VR4_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627378;
+    }
+    server_inlet_VR4_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627388;
+    }
+    server_outlet_VR4_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627398;
+    }
+    server_inlet_VR4_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627408;
+    }
+    server_outlet_VR4_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627418;
+    }
+    server_inlet_VR4_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627428;
+    }
+    server_outlet_VR4_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627438;
+    }
+    server_inlet_VR4_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       627448;
+    }
+    server_outlet_VR4_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       627453;
+    }
+    server_inlet_VR4_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       627458;
+    }
+    server_outlet_VR4_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       627463;
+    }
+    rack_air_leak_VR5_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       627468;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR5_slave;
+    }
+    rack_air_leak_VR5_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       627703;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR5_master;
+    }
+    server_inlet_VR5_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627938;
+    }
+    server_outlet_VR5_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627948;
+    }
+    server_inlet_VR5_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627958;
+    }
+    server_outlet_VR5_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627968;
+    }
+    server_inlet_VR5_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627978;
+    }
+    server_outlet_VR5_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627988;
+    }
+    server_inlet_VR5_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       627998;
+    }
+    server_outlet_VR5_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628008;
+    }
+    server_inlet_VR5_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628018;
+    }
+    server_outlet_VR5_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628028;
+    }
+    server_inlet_VR5_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628038;
+    }
+    server_outlet_VR5_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628048;
+    }
+    server_inlet_VR5_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628058;
+    }
+    server_outlet_VR5_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628068;
+    }
+    server_inlet_VR5_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628078;
+    }
+    server_outlet_VR5_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628088;
+    }
+    server_inlet_VR5_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628098;
+    }
+    server_outlet_VR5_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628108;
+    }
+    server_inlet_VR5_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628118;
+    }
+    server_outlet_VR5_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628128;
+    }
+    server_inlet_VR5_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628138;
+    }
+    server_outlet_VR5_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628148;
+    }
+    server_inlet_VR5_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628158;
+    }
+    server_outlet_VR5_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628168;
+    }
+    server_inlet_VR5_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628178;
+    }
+    server_outlet_VR5_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628188;
+    }
+    server_inlet_VR5_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628198;
+    }
+    server_outlet_VR5_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628208;
+    }
+    server_inlet_VR5_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       628218;
+    }
+    server_outlet_VR5_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       628223;
+    }
+    server_inlet_VR5_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       628228;
+    }
+    server_outlet_VR5_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       628233;
+    }
+    rack_air_leak_VR6_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       628238;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR6_slave;
+    }
+    rack_air_leak_VR6_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       628473;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR6_master;
+    }
+    server_inlet_VR6_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628708;
+    }
+    server_outlet_VR6_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628718;
+    }
+    server_inlet_VR6_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628728;
+    }
+    server_outlet_VR6_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628738;
+    }
+    server_inlet_VR6_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628748;
+    }
+    server_outlet_VR6_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628758;
+    }
+    server_inlet_VR6_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628768;
+    }
+    server_outlet_VR6_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628778;
+    }
+    server_inlet_VR6_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628788;
+    }
+    server_outlet_VR6_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628798;
+    }
+    server_inlet_VR6_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628808;
+    }
+    server_outlet_VR6_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628818;
+    }
+    server_inlet_VR6_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628828;
+    }
+    server_outlet_VR6_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628838;
+    }
+    server_inlet_VR6_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628848;
+    }
+    server_outlet_VR6_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628858;
+    }
+    server_inlet_VR6_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628868;
+    }
+    server_outlet_VR6_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628878;
+    }
+    server_inlet_VR6_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628888;
+    }
+    server_outlet_VR6_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628898;
+    }
+    server_inlet_VR6_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628908;
+    }
+    server_outlet_VR6_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628918;
+    }
+    server_inlet_VR6_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628928;
+    }
+    server_outlet_VR6_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628938;
+    }
+    server_inlet_VR6_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628948;
+    }
+    server_outlet_VR6_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628958;
+    }
+    server_inlet_VR6_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628968;
+    }
+    server_outlet_VR6_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       628978;
+    }
+    server_inlet_VR6_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       628988;
+    }
+    server_outlet_VR6_39
+    {
+        type            patch;
+        nFaces          5;
+        startFace       628993;
+    }
+    server_inlet_VR6_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       628998;
+    }
+    server_outlet_VR6_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       629003;
+    }
+    rack_air_leak_VR7_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       629008;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR7_slave;
+    }
+    rack_air_leak_VR7_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       629243;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR7_master;
+    }
+    server_inlet_VR7_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629478;
+    }
+    server_outlet_VR7_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629488;
+    }
+    server_inlet_VR7_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629498;
+    }
+    server_outlet_VR7_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629508;
+    }
+    server_inlet_VR7_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629518;
+    }
+    server_outlet_VR7_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629528;
+    }
+    server_inlet_VR7_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629538;
+    }
+    server_outlet_VR7_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629548;
+    }
+    server_inlet_VR7_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629558;
+    }
+    server_outlet_VR7_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629568;
+    }
+    server_inlet_VR7_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629578;
+    }
+    server_outlet_VR7_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629588;
+    }
+    server_inlet_VR7_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629598;
+    }
+    server_outlet_VR7_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629608;
+    }
+    server_inlet_VR7_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629618;
+    }
+    server_outlet_VR7_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629628;
+    }
+    server_inlet_VR7_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629638;
+    }
+    server_outlet_VR7_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629648;
+    }
+    server_inlet_VR7_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629658;
+    }
+    server_outlet_VR7_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629668;
+    }
+    server_inlet_VR7_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629678;
+    }
+    server_outlet_VR7_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629688;
+    }
+    server_inlet_VR7_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629698;
+    }
+    server_outlet_VR7_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629708;
+    }
+    server_inlet_VR7_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629718;
+    }
+    server_outlet_VR7_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629728;
+    }
+    server_inlet_VR7_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629738;
+    }
+    server_outlet_VR7_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629748;
+    }
+    server_inlet_VR7_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629758;
+    }
+    server_outlet_VR7_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       629768;
+    }
+    server_inlet_VR7_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       629778;
+    }
+    server_outlet_VR7_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       629783;
+    }
+    rack_air_leak_VR8_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       629788;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR8_slave;
+    }
+    rack_air_leak_VR8_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       630023;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR8_master;
+    }
+    server_inlet_VR8_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630258;
+    }
+    server_outlet_VR8_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630268;
+    }
+    server_inlet_VR8_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630278;
+    }
+    server_outlet_VR8_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630288;
+    }
+    server_inlet_VR8_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630298;
+    }
+    server_outlet_VR8_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630308;
+    }
+    server_inlet_VR8_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630318;
+    }
+    server_outlet_VR8_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630328;
+    }
+    server_inlet_VR8_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630338;
+    }
+    server_outlet_VR8_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630348;
+    }
+    server_inlet_VR8_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630358;
+    }
+    server_outlet_VR8_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630368;
+    }
+    server_inlet_VR8_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630378;
+    }
+    server_outlet_VR8_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630388;
+    }
+    server_inlet_VR8_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630398;
+    }
+    server_outlet_VR8_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630408;
+    }
+    server_inlet_VR8_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630418;
+    }
+    server_outlet_VR8_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630428;
+    }
+    server_inlet_VR8_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630438;
+    }
+    server_outlet_VR8_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630448;
+    }
+    server_inlet_VR8_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630458;
+    }
+    server_outlet_VR8_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630468;
+    }
+    server_inlet_VR8_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630478;
+    }
+    server_outlet_VR8_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630488;
+    }
+    server_inlet_VR8_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630498;
+    }
+    server_outlet_VR8_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630508;
+    }
+    server_inlet_VR8_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630518;
+    }
+    server_outlet_VR8_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630528;
+    }
+    server_inlet_VR8_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630538;
+    }
+    server_outlet_VR8_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       630548;
+    }
+    server_inlet_VR8_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       630558;
+    }
+    server_outlet_VR8_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       630563;
+    }
+    rack_air_leak_VR9_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       630568;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR9_slave;
+    }
+    rack_air_leak_VR9_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       630803;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR9_master;
+    }
+    server_inlet_VR9_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631038;
+    }
+    server_outlet_VR9_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631048;
+    }
+    server_inlet_VR9_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631058;
+    }
+    server_outlet_VR9_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631068;
+    }
+    server_inlet_VR9_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631078;
+    }
+    server_outlet_VR9_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631088;
+    }
+    server_inlet_VR9_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631098;
+    }
+    server_outlet_VR9_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631108;
+    }
+    server_inlet_VR9_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631118;
+    }
+    server_outlet_VR9_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631128;
+    }
+    server_inlet_VR9_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631138;
+    }
+    server_outlet_VR9_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631148;
+    }
+    server_inlet_VR9_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631158;
+    }
+    server_outlet_VR9_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631168;
+    }
+    server_inlet_VR9_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631178;
+    }
+    server_outlet_VR9_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631188;
+    }
+    server_inlet_VR9_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631198;
+    }
+    server_outlet_VR9_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631208;
+    }
+    server_inlet_VR9_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631218;
+    }
+    server_outlet_VR9_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631228;
+    }
+    server_inlet_VR9_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631238;
+    }
+    server_outlet_VR9_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631248;
+    }
+    server_inlet_VR9_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631258;
+    }
+    server_outlet_VR9_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631268;
+    }
+    server_inlet_VR9_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631278;
+    }
+    server_outlet_VR9_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631288;
+    }
+    server_inlet_VR9_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631298;
+    }
+    server_outlet_VR9_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631308;
+    }
+    server_inlet_VR9_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631318;
+    }
+    server_outlet_VR9_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631328;
+    }
+    server_inlet_VR9_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       631338;
+    }
+    server_outlet_VR9_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       631343;
+    }
+    rack_air_leak_VR10_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       631348;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR10_slave;
+    }
+    rack_air_leak_VR10_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       631583;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR10_master;
+    }
+    server_inlet_VR10_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631818;
+    }
+    server_outlet_VR10_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631828;
+    }
+    server_inlet_VR10_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631838;
+    }
+    server_outlet_VR10_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631848;
+    }
+    server_inlet_VR10_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631858;
+    }
+    server_outlet_VR10_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631868;
+    }
+    server_inlet_VR10_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631878;
+    }
+    server_outlet_VR10_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631888;
+    }
+    server_inlet_VR10_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631898;
+    }
+    server_outlet_VR10_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631908;
+    }
+    server_inlet_VR10_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631918;
+    }
+    server_outlet_VR10_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631928;
+    }
+    server_inlet_VR10_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631938;
+    }
+    server_outlet_VR10_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631948;
+    }
+    server_inlet_VR10_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631958;
+    }
+    server_outlet_VR10_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631968;
+    }
+    server_inlet_VR10_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631978;
+    }
+    server_outlet_VR10_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631988;
+    }
+    server_inlet_VR10_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       631998;
+    }
+    server_outlet_VR10_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632008;
+    }
+    server_inlet_VR10_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632018;
+    }
+    server_outlet_VR10_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632028;
+    }
+    server_inlet_VR10_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632038;
+    }
+    server_outlet_VR10_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632048;
+    }
+    server_inlet_VR10_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632058;
+    }
+    server_outlet_VR10_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632068;
+    }
+    server_inlet_VR10_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632078;
+    }
+    server_outlet_VR10_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632088;
+    }
+    server_inlet_VR10_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632098;
+    }
+    server_outlet_VR10_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632108;
+    }
+    server_inlet_VR10_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       632118;
+    }
+    server_outlet_VR10_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       632123;
+    }
+    rack_air_leak_VR11_master
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       632128;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR11_slave;
+    }
+    rack_air_leak_VR11_slave
+    {
+        type            cyclic;
+        inGroups        1(cyclic);
+        nFaces          235;
+        startFace       632363;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  rack_air_leak_VR11_master;
+    }
+    server_inlet_VR11_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632598;
+    }
+    server_outlet_VR11_3
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632608;
+    }
+    server_inlet_VR11_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632618;
+    }
+    server_outlet_VR11_5
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632628;
+    }
+    server_inlet_VR11_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632638;
+    }
+    server_outlet_VR11_7
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632648;
+    }
+    server_inlet_VR11_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632658;
+    }
+    server_outlet_VR11_9
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632668;
+    }
+    server_inlet_VR11_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632678;
+    }
+    server_outlet_VR11_11
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632688;
+    }
+    server_inlet_VR11_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632698;
+    }
+    server_outlet_VR11_13
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632708;
+    }
+    server_inlet_VR11_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632718;
+    }
+    server_outlet_VR11_15
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632728;
+    }
+    server_inlet_VR11_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632738;
+    }
+    server_outlet_VR11_17
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632748;
+    }
+    server_inlet_VR11_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632758;
+    }
+    server_outlet_VR11_19
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632768;
+    }
+    server_inlet_VR11_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632778;
+    }
+    server_outlet_VR11_21
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632788;
+    }
+    server_inlet_VR11_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632798;
+    }
+    server_outlet_VR11_23
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632808;
+    }
+    server_inlet_VR11_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632818;
+    }
+    server_outlet_VR11_25
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632828;
+    }
+    server_inlet_VR11_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632838;
+    }
+    server_outlet_VR11_27
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632848;
+    }
+    server_inlet_VR11_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632858;
+    }
+    server_outlet_VR11_29
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632868;
+    }
+    server_inlet_VR11_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632878;
+    }
+    server_outlet_VR11_31
+    {
+        type            patch;
+        nFaces          10;
+        startFace       632888;
+    }
+    server_inlet_VR11_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       632898;
+    }
+    server_outlet_VR11_40
+    {
+        type            patch;
+        nFaces          5;
+        startFace       632903;
+    }
+    false_ceiling_panel_master_patches
+    {
+        type            wall;
+        inGroups        2(wall false_ceiling_panel);
+        nFaces          2351;
+        startFace       632908;
+    }
+    false_ceiling_panel_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall false_ceiling_panel);
+        nFaces          2351;
+        startFace       635259;
+    }
+    box_containment1_left_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_containment1_left_face);
+        nFaces          180;
+        startFace       637610;
+    }
+    box_containment1_left_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_containment1_left_face);
+        nFaces          180;
+        startFace       637790;
+    }
+    box_containment1_right_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_containment1_right_face);
+        nFaces          302;
+        startFace       637970;
+    }
+    box_containment1_right_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_containment1_right_face);
+        nFaces          302;
+        startFace       638272;
+    }
+    box_containment2_left_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_containment2_left_face);
+        nFaces          396;
+        startFace       638574;
+    }
+    box_containment2_left_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_containment2_left_face);
+        nFaces          396;
+        startFace       638970;
+    }
+    box_containment2_right_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_containment2_right_face);
+        nFaces          180;
+        startFace       639366;
+    }
+    box_containment2_right_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_containment2_right_face);
+        nFaces          180;
+        startFace       639546;
+    }
+    box_duct1_left_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct1_left_face);
+        nFaces          21;
+        startFace       639726;
+    }
+    box_duct1_left_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct1_left_face);
+        nFaces          21;
+        startFace       639747;
+    }
+    box_duct1_right_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct1_right_face);
+        nFaces          27;
+        startFace       639768;
+    }
+    box_duct1_right_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct1_right_face);
+        nFaces          27;
+        startFace       639795;
+    }
+    box_duct1_front_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct1_front_face);
+        nFaces          279;
+        startFace       639822;
+    }
+    box_duct1_front_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct1_front_face);
+        nFaces          279;
+        startFace       640101;
+    }
+    box_duct1_rear_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct1_rear_face);
+        nFaces          312;
+        startFace       640380;
+    }
+    box_duct1_rear_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct1_rear_face);
+        nFaces          312;
+        startFace       640692;
+    }
+    box_duct2_left_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct2_left_face);
+        nFaces          27;
+        startFace       641004;
+    }
+    box_duct2_left_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct2_left_face);
+        nFaces          27;
+        startFace       641031;
+    }
+    box_duct2_right_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct2_right_face);
+        nFaces          21;
+        startFace       641058;
+    }
+    box_duct2_right_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct2_right_face);
+        nFaces          21;
+        startFace       641079;
+    }
+    box_duct2_front_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct2_front_face);
+        nFaces          258;
+        startFace       641100;
+    }
+    box_duct2_front_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct2_front_face);
+        nFaces          258;
+        startFace       641358;
+    }
+    box_duct2_rear_face_master_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct2_rear_face);
+        nFaces          288;
+        startFace       641616;
+    }
+    box_duct2_rear_face_slave_patches
+    {
+        type            wall;
+        inGroups        2(wall box_duct2_rear_face);
+        nFaces          288;
+        startFace       641904;
+    }
+    opening_false_ceiling_celling_opening_1_master_patches
+    {
+        type            cyclic;
+        inGroups        2(cyclic opening_false_ceiling_celling_opening_1);
+        nFaces          156;
+        startFace       642192;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  opening_false_ceiling_celling_opening_1_slave_patches;
+    }
+    opening_false_ceiling_celling_opening_1_slave_patches
+    {
+        type            cyclic;
+        inGroups        2(cyclic opening_false_ceiling_celling_opening_1);
+        nFaces          156;
+        startFace       642348;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  opening_false_ceiling_celling_opening_1_master_patches;
+    }
+    opening_false_ceiling_celling_opening_2_master_patches
+    {
+        type            cyclic;
+        inGroups        2(cyclic opening_false_ceiling_celling_opening_2);
+        nFaces          144;
+        startFace       642504;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  opening_false_ceiling_celling_opening_2_slave_patches;
+    }
+    opening_false_ceiling_celling_opening_2_slave_patches
+    {
+        type            cyclic;
+        inGroups        2(cyclic opening_false_ceiling_celling_opening_2);
+        nFaces          144;
+        startFace       642648;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  opening_false_ceiling_celling_opening_2_master_patches;
+    }
+    opening_false_ceiling_celling_opening_4_master_patches
+    {
+        type            cyclic;
+        inGroups        2(cyclic opening_false_ceiling_celling_opening_4);
+        nFaces          476;
+        startFace       642792;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  opening_false_ceiling_celling_opening_4_slave_patches;
+    }
+    opening_false_ceiling_celling_opening_4_slave_patches
+    {
+        type            cyclic;
+        inGroups        2(cyclic opening_false_ceiling_celling_opening_4);
+        nFaces          476;
+        startFace       643268;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  opening_false_ceiling_celling_opening_4_master_patches;
+    }
+    opening_false_ceiling_celling_opening_5_master_patches
+    {
+        type            cyclic;
+        inGroups        2(cyclic opening_false_ceiling_celling_opening_5);
+        nFaces          544;
+        startFace       643744;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  opening_false_ceiling_celling_opening_5_slave_patches;
+    }
+    opening_false_ceiling_celling_opening_5_slave_patches
+    {
+        type            cyclic;
+        inGroups        2(cyclic opening_false_ceiling_celling_opening_5);
+        nFaces          544;
+        startFace       644288;
+        matchTolerance  0.0001;
+        transform       unknown;
+        neighbourPatch  opening_false_ceiling_celling_opening_5_master_patches;
+    }
+)
+
+// ************************************************************************* //

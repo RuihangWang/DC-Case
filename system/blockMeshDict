@@ -1,0 +1,58 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+|       o          |                                                          |
+|    o     o       | HELYX-OS                                                 |
+|   o   O   o      | Version: v2.4.0                                          |
+|    o     o       | Web:     http://www.engys.com                            |
+|       o          |                                                          |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location system;
+    object blockMeshDict;
+}
+
+scale 1;
+vertices
+(
+    ( 0.0 0.0 0.0 )
+    ( 21.6 0.0 0.0 )
+    ( 21.6 6.800000000000001 0.0 )
+    ( 0.0 6.800000000000001 0.0 )
+    ( 0.0 0.0 3.6 )
+    ( 21.6 0.0 3.6 )
+    ( 21.6 6.800000000000001 3.6 )
+    ( 0.0 6.800000000000001 3.6 )
+);
+
+blocks
+(
+    hex
+    ( 0 1 2 3 4 5 6 7 )
+    ( 108 34 18 )
+    simpleGrading ( 1 1 1 )
+);
+
+edges
+();
+
+patches
+(
+   wall room_wall_ffminx
+   (( 0 4 7 3 ))
+   wall room_wall_ffmaxx
+   (( 1 2 6 5 ))
+   wall room_wall_ffminy
+   (( 0 1 5 4 ))
+   wall room_wall_ffmaxy
+   (( 3 7 6 2 ))
+   wall room_wall_ffminz
+   (( 0 3 2 1 ))
+   wall room_wall_ffmaxz
+   (( 4 5 6 7 ))
+);
+
+mergePatchPairs
+();

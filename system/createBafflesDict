@@ -1,0 +1,386 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      createBafflesDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+// Whether to convert internal faces only (so leave boundary faces intact).
+// This is only relevant if your face selection type can pick up boundary
+// faces.
+internalFacesOnly true;
+
+fields true;
+
+// Baffles to create.
+baffles
+{
+    
+                false_ceiling_panel
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (0.0 0.0 3.0);
+                    span        (21.6 6.800000000000001 0);
+                    patches
+                    {
+                        master
+                        {
+                            name            false_ceiling_panel_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            false_ceiling_panel_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_containment1_left_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (5.0 2.8 0.0);
+                    span        (0 1.2000000000000002 2.4);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_containment1_left_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_containment1_left_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_containment1_right_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (10.2 2.8 0.0);
+                    span        (0 1.2000000000000002 2.4);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_containment1_right_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_containment1_right_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_containment2_left_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (11.8 2.8 0.0);
+                    span        (0 1.2000000000000002 2.4);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_containment2_left_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_containment2_left_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_containment2_right_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (16.6 2.8 0.0);
+                    span        (0 1.2000000000000002 2.4);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_containment2_right_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_containment2_right_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_duct1_left_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (5.0 2.8 2.4);
+                    span        (0 1.2000000000000002 0.6);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_duct1_left_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_duct1_left_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_duct1_right_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (10.2 2.8 2.4);
+                    span        (0 1.2000000000000002 0.6);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_duct1_right_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_duct1_right_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_duct1_front_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (5.0 2.8 2.4);
+                    span        (5.199999999999999 0 0.6);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_duct1_front_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_duct1_front_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_duct1_rear_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (5.0 4.0 2.4);
+                    span        (5.199999999999999 0 0.6);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_duct1_rear_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_duct1_rear_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_duct2_left_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (11.8 2.8 2.4);
+                    span        (0 1.2000000000000002 0.6);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_duct2_left_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_duct2_left_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_duct2_right_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (16.6 2.8 2.4);
+                    span        (0 1.2000000000000002 0.6);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_duct2_right_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_duct2_right_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_duct2_front_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (11.8 2.8 2.4);
+                    span        (4.800000000000001 0 0.6);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_duct2_front_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_duct2_front_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                box_duct2_rear_face
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (11.8 4.0 2.4);
+                    span        (4.800000000000001 0 0.6);
+                    patches
+                    {
+                        master
+                        {
+                            name            box_duct2_rear_face_master_patches;
+                            type            wall;
+                        }
+                        slave
+                        {
+                            name            box_duct2_rear_face_slave_patches;
+                            type            wall;
+                        }
+                    }
+                }
+                
+                opening_false_ceiling_celling_opening_1
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (5.0 2.8 3.0);
+                    span        (5.2 1.2 0);
+                    patches
+                    {
+                        master
+                        {
+                            name            opening_false_ceiling_celling_opening_1_master_patches;
+                            type            cyclic;
+                            neighbourPatch  opening_false_ceiling_celling_opening_1_slave_patches;
+                        }
+                        slave
+                        {
+                            name            opening_false_ceiling_celling_opening_1_slave_patches;
+                            type            cyclic;
+                            neighbourPatch  opening_false_ceiling_celling_opening_1_master_patches;
+                        }
+                    }
+                }
+                
+                opening_false_ceiling_celling_opening_2
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (11.8 2.8 3.0);
+                    span        (4.8 1.2 0);
+                    patches
+                    {
+                        master
+                        {
+                            name            opening_false_ceiling_celling_opening_2_master_patches;
+                            type            cyclic;
+                            neighbourPatch  opening_false_ceiling_celling_opening_2_slave_patches;
+                        }
+                        slave
+                        {
+                            name            opening_false_ceiling_celling_opening_2_slave_patches;
+                            type            cyclic;
+                            neighbourPatch  opening_false_ceiling_celling_opening_2_master_patches;
+                        }
+                    }
+                }
+                
+                opening_false_ceiling_celling_opening_4
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (0.0 0.0 3.0);
+                    span        (2.8 6.8 0);
+                    patches
+                    {
+                        master
+                        {
+                            name            opening_false_ceiling_celling_opening_4_master_patches;
+                            type            cyclic;
+                            neighbourPatch  opening_false_ceiling_celling_opening_4_slave_patches;
+                        }
+                        slave
+                        {
+                            name            opening_false_ceiling_celling_opening_4_slave_patches;
+                            type            cyclic;
+                            neighbourPatch  opening_false_ceiling_celling_opening_4_master_patches;
+                        }
+                    }
+                }
+                
+                opening_false_ceiling_celling_opening_5
+                {
+                    type        searchableSurface;
+                    surface     searchablePlate;
+                    origin      (18.4 0.0 3.0);
+                    span        (3.2 6.8 0);
+                    patches
+                    {
+                        master
+                        {
+                            name            opening_false_ceiling_celling_opening_5_master_patches;
+                            type            cyclic;
+                            neighbourPatch  opening_false_ceiling_celling_opening_5_slave_patches;
+                        }
+                        slave
+                        {
+                            name            opening_false_ceiling_celling_opening_5_slave_patches;
+                            type            cyclic;
+                            neighbourPatch  opening_false_ceiling_celling_opening_5_master_patches;
+                        }
+                    }
+                }
+                
+}
